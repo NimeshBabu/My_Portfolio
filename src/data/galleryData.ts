@@ -1,108 +1,208 @@
 export interface GalleryItem {
     id: string
     title: string
-    description: string
     image: string
-    tools: string[]
-    aspectRatio: string
+    isRecent?: boolean
+    aspectRatio?: string
+    description?: string
+    tools?: string[]
 }
 
 export const galleryItems: GalleryItem[] = [
+    // --- RECENTLY ADDED DESIGNS ---
+    {
+        id: "dantfight-poster",
+        title: "Dantfight Artwork",
+        image: "/Graphic Design/Dantfight.jpg",
+        isRecent: true,
+    },
+    {
+        id: "aburi-flyer",
+        title: "Aburi Flyer Design",
+        image: "/Graphic Design/Aburi flyer.png",
+        isRecent: true,
+    },
+    {
+        id: "discount-poster",
+        title: "5% Special Offer Banner",
+        image: "/Graphic Design/5.png",
+        isRecent: true,
+    },
+    {
+        id: "chabahil-poster",
+        title: "Chabahil Project Poster",
+        image: "/Graphic Design/Completed Chabahil.png",
+        isRecent: true,
+    },
+    {
+        id: "constitution-day",
+        title: "Constitution Day Banner",
+        image: "/Graphic Design/Constitution day.png",
+        isRecent: true,
+    },
+    {
+        id: "karelia-uni",
+        title: "Karelia University Poster",
+        image: "/Graphic Design/Karelia University of Applied Sciences_.png",
+        isRecent: true,
+    },
+    {
+        id: "london-met-uni",
+        title: "London Metropolitan Uni Poster",
+        image: "/Graphic Design/London Metropolitan University3.png",
+        isRecent: true,
+    },
+    {
+        id: "ucb-poster",
+        title: "University College Birmingham",
+        image: "/Graphic Design/University College Birmingham.png",
+        isRecent: true,
+    },
+    {
+        id: "music-poster",
+        title: "Music Event Poster",
+        image: "/Graphic Design/Music1.png",
+        isRecent: true,
+    },
+    {
+        id: "training-session",
+        title: "Training Session Poster",
+        image: "/Graphic Design/Training Session.png",
+        isRecent: true,
+    },
+    {
+        id: "rakshyabandhan-1",
+        title: "Raksha Bandhan Artwork I",
+        image: "/Graphic Design/rakshyabandhan.png",
+        isRecent: true,
+    },
+    {
+        id: "rakshyabandhan-2",
+        title: "Raksha Bandhan Artwork II",
+        image: "/Graphic Design/rakshyabandhan3.png",
+        isRecent: true,
+    },
+    {
+        id: "support-banner-1",
+        title: "Support Creative Banner I",
+        image: "/Graphic Design/Support.png",
+        isRecent: true,
+    },
+    {
+        id: "support-banner-2",
+        title: "Support Creative Banner II",
+        image: "/Graphic Design/Support2.png",
+        isRecent: true,
+    },
+    {
+        id: "artboard-1",
+        title: "Visual Identity Showcase",
+        image: "/Graphic Design/Artboard 1.png",
+        isRecent: true,
+    },
+    {
+        id: "artboard-copy",
+        title: "Creative Artboard Design",
+        image: "/Graphic Design/Artboard 1 copy.png",
+        isRecent: true,
+    },
+    {
+        id: "artboard-copy-5",
+        title: "Creative Poster Design I",
+        image: "/Graphic Design/Artboard 1 copy 5.png",
+        isRecent: true,
+    },
+    {
+        id: "artboard-copy-6",
+        title: "Creative Poster Design II",
+        image: "/Graphic Design/Artboard 1 copy 6.png",
+        isRecent: true,
+    },
+
+    // --- OTHER GRAPHIC DESIGNS ---
     {
         id: "krishna-poster",
-        title: "Krishna - Cosmic Consciousness",
-        description: "A dynamic mythological concept artwork depicting Lord Krishna with a powerful dark-mode aesthetic, cosmic energy portal background, and bold Sanskrit & English typography.",
+        title: "Krishna Cosmic Art",
         image: "/Graphic Design/Krishna.png",
-        tools: ["Photoshop"],
-        aspectRatio: "aspect-[4/5]",
+        isRecent: false,
     },
     {
         id: "glowing-poster",
-        title: "Follow The Glow Poster",
-        description: "An atmospheric surreal artwork exploring light emission, typography hierarchy, and ethereal mood composition in misty outdoor environments.",
+        title: "Follow The Glow Artwork",
         image: "/Graphic Design/Glowing.png",
-        tools: ["Photoshop"],
-        aspectRatio: "aspect-[4/5]",
+        isRecent: false,
     },
     {
         id: "bitchari-poster",
-        title: "Bitchari Pop Art Poster",
-        description: "A bold retro pop-art poster design combining dual-language typography, halftone texture effects, and iconic character imagery to celebrate pop culture aesthetics.",
+        title: "Bitichari Pop Art Poster",
         image: "/Graphic Design/Bitichari3.png",
-        tools: ["Photoshop"],
-        aspectRatio: "aspect-[4/5]",
+        isRecent: false,
     },
     {
         id: "dreaming-poster",
         title: "Surreal Dreaming Poster",
-        description: "An artistic poster concept blending dreamy visuals, atmospheric lighting, and expressive color palettes to evoke creative emotion and narrative depth.",
         image: "/Graphic Design/Dreaming.png",
-        tools: ["Photoshop"],
-        aspectRatio: "aspect-[4/5]",
+        isRecent: false,
     },
     {
-        id: "second-post",
-        title: "Brand Promotional Art",
-        description: "A clean digital artwork poster focusing on balanced composition, modern visual elements, and high-impact visual aesthetics for social engagement.",
-        image: "/Graphic Design/Second.png",
-        tools: ["Photoshop"],
-        aspectRatio: "aspect-[4/5]",
+        id: "burgur-design",
+        title: "Burger Advertising Poster",
+        image: "/Graphic Design/BurgurDesign.png",
+        isRecent: false,
+    },
+    {
+        id: "food-design",
+        title: "Gourmet Food Banner",
+        image: "/Graphic Design/Food Design.png",
+        isRecent: false,
     },
     {
         id: "travel-poster",
         title: "Explore Travel Campaign",
-        description: "A vibrant promotional travel poster showcasing majestic landscapes with bold typography and immersive composition designed for tourism marketing.",
         image: "/Graphic Design/Travel.png",
-        tools: ["Photoshop"],
-        aspectRatio: "aspect-[4/5]",
-    },
-    {
-        id: "third-poster",
-        title: "Minimalist Identity Design",
-        description: "A refined brand showcase poster highlighting spatial structure, elegant typography choices, and harmonious contrast.",
-        image: "/Graphic Design/Third.png",
-        tools: ["Photoshop"],
-        aspectRatio: "aspect-[3/4]",
-    },
-    {
-        id: "creative-poster",
-        title: "Modern Conceptual Poster",
-        description: "A contemporary graphic poster exploring abstract forms, sharp contrast, and sleek typography layout for modern exhibition and brand identity.",
-        image: "/Graphic Design/poster.png",
-        tools: ["Photoshop"],
-        aspectRatio: "aspect-[3/4]",
+        isRecent: false,
     },
     {
         id: "coffee-post",
-        title: "Aesthetic Coffee Post",
-        description: "A minimal and warm Instagram post design created to evoke comfort. Highlights typographic hierarchy and clean vector illustration elements for modern café branding.",
+        title: "Coffee Social Media Post",
         image: "/Graphic Design/CofeePost.png",
-        tools: ["Photoshop"],
-        aspectRatio: "aspect-[1/1]",
-    },
-    {
-        id: "burger-design",
-        title: "Burger Advertising Poster",
-        description: "A mouth-watering marketing post designed to draw focus to composition, depth, and vibrant colors. The design leverages dynamic lighting and shadow manipulation to make the main product stand out.",
-        image: "/Graphic Design/BurgurDesign.png",
-        tools: ["Photoshop"],
-        aspectRatio: "aspect-[4/5]",
-    },
-    {
-        id: "food-design",
-        title: "Gourmet Banner Design",
-        description: "An elegant promotional banner featuring rich textures, clean layout grids, and visual focus on organic ingredients. Designed with high-contrast color choices suitable for digital menus.",
-        image: "/Graphic Design/Food Design.png",
-        tools: ["Photoshop"],
-        aspectRatio: "aspect-[4/5]",
+        isRecent: false,
     },
     {
         id: "flyer-design",
         title: "Corporate Event Flyer",
-        description: "A professional and structured print flyer utilizing geometric layout grids. Emphasizes clean information hierarchy, legible typography paths, and functional brand representation.",
         image: "/Graphic Design/Flyer.png",
-        tools: ["Photoshop"],
-        aspectRatio: "aspect-[1/1.414]",
+        isRecent: false,
+    },
+    {
+        id: "second-post",
+        title: "Brand Promotional Art",
+        image: "/Graphic Design/Second.png",
+        isRecent: false,
+    },
+    {
+        id: "third-poster",
+        title: "Minimalist Identity Design",
+        image: "/Graphic Design/Third.png",
+        isRecent: false,
+    },
+    {
+        id: "creative-poster",
+        title: "Modern Conceptual Poster",
+        image: "/Graphic Design/poster.png",
+        isRecent: false,
     },
 ]
+
+export const recentGalleryItems = galleryItems.filter((item) => item.isRecent)
+export const otherGalleryItems = galleryItems.filter((item) => !item.isRecent)
+
+// Homepage selection: 2 from Recent + 1 from Other Graphic Designs
+export const featuredGalleryItems: GalleryItem[] = [
+    ...recentGalleryItems.slice(0, 2),
+    ...otherGalleryItems.slice(0, 1),
+]
+
+
+
 

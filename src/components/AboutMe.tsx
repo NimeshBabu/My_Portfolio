@@ -90,7 +90,7 @@ const AboutMe: React.FC = () => {
 
                     {/* Resume Button */}
                     <motion.div variants={itemVariants}>
-                        <a href="/NimeshBabuThapa.pdf" target="_blank" rel="noopener noreferrer">
+                        <a href="/NimeshBabuThapa_CV.pdf" target="_blank" rel="noopener noreferrer">
                             <div className="relative inline-block group mt-8">
                                 <svg
                                     xmlns="http://www.w3.org/2000/svg"
