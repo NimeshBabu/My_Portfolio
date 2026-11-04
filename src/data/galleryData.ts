@@ -11,6 +11,36 @@ export interface GalleryItem {
 export const galleryItems: GalleryItem[] = [
     // --- RECENTLY ADDED DESIGNS ---
     {
+        id: "uca-hiring-manager",
+        title: "UniConsultants Hiring: Europe Dept Manager",
+        image: "/Graphic Design/Hiring.png",
+        isRecent: true,
+    },
+    {
+        id: "uca-hiring-receptionist",
+        title: "UniConsultants Hiring: Receptionist",
+        image: "/Graphic Design/Hiring copy.png",
+        isRecent: true,
+    },
+    {
+        id: "uca-ielts-campaign",
+        title: "UniConsultants IELTS Campaign",
+        image: "/Graphic Design/ILETS3.png",
+        isRecent: true,
+    },
+    {
+        id: "uca-invitation-dashain-tihar",
+        title: "Dashain & Tihar Celebration Invitation",
+        image: "/Graphic Design/Invitation (2).png",
+        isRecent: true,
+    },
+    {
+        id: "uca-korean-embassy-notice",
+        title: "Korean Embassy Document Verification Notice",
+        image: "/Graphic Design/२.png",
+        isRecent: true,
+    },
+    {
         id: "dantfight-poster",
         title: "Dantfight Artwork",
         image: "/Graphic Design/Dantfight.jpg",
@@ -120,6 +150,36 @@ export const galleryItems: GalleryItem[] = [
     },
 
     // --- OTHER GRAPHIC DESIGNS ---
+    {
+        id: "rain-poster",
+        title: "Peace in Differences Rainy Artwork",
+        image: "/Graphic Design/Rain2.png",
+        isRecent: false,
+    },
+    {
+        id: "floral-shape-portrait",
+        title: "Floral Double-Exposure Portrait",
+        image: "/Graphic Design/Floral shape.png",
+        isRecent: false,
+    },
+    {
+        id: "heart-poster-design",
+        title: "Cosmic Heart Conceptual Poster",
+        image: "/Graphic Design/HeartPosterDesign.png",
+        isRecent: false,
+    },
+    {
+        id: "grids-poster",
+        title: "Trust The Timing Grid Poster",
+        image: "/Graphic Design/Grids Poster.png",
+        isRecent: false,
+    },
+    {
+        id: "fear-poster",
+        title: "FEAR Psychological Art Poster",
+        image: "/Graphic Design/Scared.png",
+        isRecent: false,
+    },
     {
         id: "krishna-poster",
         title: "Krishna Cosmic Art",
