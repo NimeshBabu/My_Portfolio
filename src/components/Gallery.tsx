@@ -9,7 +9,7 @@ import { galleryItems, featuredGalleryItems } from "@/data/galleryData"
 export default function Gallery() {
     const [selectedIndex, setSelectedIndex] = useState<number | null>(null)
 
-    // Landing page displays 2 items from recent + 1 item from other designs
+    // Landing page displays 2 items from other designs with 1 recent item in the middle
     const featuredItems = featuredGalleryItems
 
     // Handle Lightbox navigation

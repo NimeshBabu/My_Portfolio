@@ -11,6 +11,12 @@ export interface GalleryItem {
 export const galleryItems: GalleryItem[] = [
     // --- RECENTLY ADDED DESIGNS ---
     {
+        id: "uca-korean-embassy-notice",
+        title: "Korean Embassy Document Verification Notice",
+        image: "/Graphic Design/२.png",
+        isRecent: true,
+    },
+    {
         id: "uca-hiring-manager",
         title: "UniConsultants Hiring: Europe Dept Manager",
         image: "/Graphic Design/Hiring.png",
@@ -32,12 +38,6 @@ export const galleryItems: GalleryItem[] = [
         id: "uca-invitation-dashain-tihar",
         title: "Dashain & Tihar Celebration Invitation",
         image: "/Graphic Design/Invitation (2).png",
-        isRecent: true,
-    },
-    {
-        id: "uca-korean-embassy-notice",
-        title: "Korean Embassy Document Verification Notice",
-        image: "/Graphic Design/२.png",
         isRecent: true,
     },
     {
@@ -151,6 +151,36 @@ export const galleryItems: GalleryItem[] = [
 
     // --- OTHER GRAPHIC DESIGNS ---
     {
+        id: "beneath-the-canopy-poster",
+        title: "Beneath The Canopy Poster",
+        image: "/Graphic Design/Tree.png",
+        isRecent: false,
+    },
+    {
+        id: "billie-eilish-poster",
+        title: "Billie Eilish — Happier Than Ever",
+        image: "/Graphic Design/BilliePoster.png",
+        isRecent: false,
+    },
+    {
+        id: "fear-limits-freedom-poster",
+        title: "Fear Limits Freedom Poster",
+        image: "/Graphic Design/Portrait.png",
+        isRecent: false,
+    },
+    {
+        id: "john-rai-concert-poster",
+        title: "John Rai Live Motion Poster",
+        image: "/Graphic Design/John.png",
+        isRecent: false,
+    },
+    {
+        id: "ximaita-kakku-poster",
+        title: "Ximaita Kakku Conceptual Poster",
+        image: "/Graphic Design/Kakku२.png",
+        isRecent: false,
+    },
+    {
         id: "rain-poster",
         title: "Peace in Differences Rainy Artwork",
         image: "/Graphic Design/Rain2.png",
@@ -257,10 +287,11 @@ export const galleryItems: GalleryItem[] = [
 export const recentGalleryItems = galleryItems.filter((item) => item.isRecent)
 export const otherGalleryItems = galleryItems.filter((item) => !item.isRecent)
 
-// Homepage selection: 2 from Recent + 1 from Other Graphic Designs
+// Homepage selection: 1 from Other + 1 from Recent (middle) + 1 from Other
 export const featuredGalleryItems: GalleryItem[] = [
-    ...recentGalleryItems.slice(0, 2),
     ...otherGalleryItems.slice(0, 1),
+    ...recentGalleryItems.slice(0, 1),
+    ...otherGalleryItems.slice(1, 2),
 ]
 
 
